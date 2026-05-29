@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Musical Ramos</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:'Segoe UI',sans-serif;
+    background:black;
+    color:white;
+    overflow:hidden;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    align-items:center;
+    padding:0 8%;
+
+    background:
+    linear-gradient(to right, rgba(0,0,0,0.95) 35%, rgba(0,0,0,0.3)),
+    url('https://images.unsplash.com/photo-1507838153414-b4b713384a76?q=80&w=1920');
+
+    background-size:cover;
+    background-position:center;
+    animation:zoom 18s infinite alternate;
+}
+
+/* ZOOM */
+@keyframes zoom{
+    from{background-size:100%;}
+    to{background-size:115%;}
+}
+
+/* CAJA DIFERENTE */
+.contenido{
+    max-width:550px;
+    padding:50px;
+
+    background:rgba(10,10,20,0.6);
+    backdrop-filter:blur(15px);
+
+    border-left:4px solid #ffd700;
+    border-radius:20px;
+
+    box-shadow:
+    0 0 40px rgba(255,215,0,0.2),
+    inset 0 0 30px rgba(0,0,0,0.6);
+
+    transform:skewY(-2deg);
+    animation:entrada 1.2s ease;
+}
+
+/* CORREGIR TEXTO */
+.contenido > *{
+    transform:skewY(2deg);
+}
+
+/* LOGO */
+.logo{
+    font-size:4rem;
+    font-weight:bold;
+    letter-spacing:6px;
+
+    color:#ffd700;
+    text-shadow:0 0 20px rgba(255,215,0,0.7);
+}
+
+/* DETALLE LINEA */
+.linea{
+    width:70px;
+    height:3px;
+    background:#ffd700;
+    margin:15px 0 20px;
+}
+
+/* ESLOGAN */
+.eslogan{
+    font-size:1.4rem;
+    font-style:italic;
+    color:#f5d77a;
+    margin-bottom:15px;
+}
+
+/* TITULO */
+h1{
+    font-size:2.3rem;
+    margin-bottom:15px;
+}
+
+/* TEXTO */
+p{
+    color:#ccc;
+    margin-bottom:30px;
+}
+
+/* BOTON */
+.btn{
+    padding:15px 40px;
+    border:2px solid #ffd700;
+    color:#ffd700;
+    text-decoration:none;
+    border-radius:30px;
+    transition:.3s;
+}
+
+.btn:hover{
+    background:#ffd700;
+    color:black;
+    box-shadow:0 0 25px #ffd700;
+}
+
+/* DETALLE EXTRA (ondas musicales) */
+.decoracion{
+    position:absolute;
+    bottom:40px;
+    right:60px;
+    font-size:5rem;
+    opacity:0.08;
+    animation:flotar 6s infinite ease-in-out;
+}
+
+@keyframes flotar{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-20px);}
+}
+
+/* ENTRADA */
+@keyframes entrada{
+    from{opacity:0; transform:translateY(40px);}
+    to{opacity:1;}
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+    .contenido{
+        transform:none;
+    }
+    .contenido > *{
+        transform:none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="hero">
+
+    <div class="contenido">
+
+        <div class="logo">MUSICAL RAMOS</div>
+        <div class="linea"></div>
+
+        <div class="eslogan">El alma del jazz vive en cada nota 🎷</div>
+
+        <h1>Instrumentos de viento que cuentan historias</h1>
+
+        <p>Trompetas • Saxofones • Trombones • Clarinetes  
+        Sonido profesional • Calidad premium • Envíos a todo México</p>
+
+        <a href="tienda2.html" class="btn">EXPLORAR</a>
+
+    </div>
+
+    <div class="decoracion">🎷</div>
+
+</div>
+
+</body>
+</html>
